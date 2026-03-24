@@ -1,0 +1,47 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    line-height: 1.6em;
+}
+.container{
+    max-width: 960px;
+    margin: 50px auto;
+}
+.box {
+    background: green;
+    color: white;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+.box h3 {
+    text-align: center;
+}
+.box p {
+    text-align: right;
+}
+#caja1{
+
+}
+#caja2{
+    float: left;
+    width: 68%;
+}
+#caja3{
+    float: right;
+    width: 30%;
+}
+#caja4{
+    background: red;
+}
+.clearfix {
+    clear: both;
+}
+.box-relativo {
+    position: relative;
+    width: 200px;
+    background-color: yellow;
+    color: black;
+    left: 400px;
+    top:-100px;
+}
